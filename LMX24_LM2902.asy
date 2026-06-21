@@ -1,0 +1,29 @@
+Version 4
+SymbolType BLOCK
+LINE Normal -48 48 -48 -48
+LINE Normal 65 0 -48 48
+LINE Normal -48 -48 65 0
+LINE Normal -28 -23 -41 -24
+LINE Normal -26 19 -40 18
+LINE Normal -32 26 -33 10
+LINE Normal 0 -48 0 -27
+LINE Normal 0 48 0 28
+LINE Normal -80 -32 -48 -32
+LINE Normal -80 31 -47 31
+SYMATTR Prefix X
+SYMATTR Value LMX24_LM2902
+PIN -80 32 NONE 8
+PINATTR PinName VIN+
+PINATTR SpiceOrder 1
+PIN -80 -32 NONE 8
+PINATTR PinName VIN-
+PINATTR SpiceOrder 2
+PIN 0 -48 NONE 8
+PINATTR PinName VCC+
+PINATTR SpiceOrder 3
+PIN 0 48 NONE 8
+PINATTR PinName VEE
+PINATTR SpiceOrder 4
+PIN 64 0 NONE 8
+PINATTR PinName VOUT
+PINATTR SpiceOrder 5
